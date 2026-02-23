@@ -1,0 +1,111 @@
+/* Font + Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 800px;
+  width: 100%;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  background: #2563eb;
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 10px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Titles */
+h2 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 10px;
+}
+
+.bar {
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 8px;
+  background: #3b82f6;
+}
+
+.p90 { width: 90%; }
+.p85 { width: 85%; }
+.p80 { width: 80%; }
+.p88 { width: 88%; }
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+/* Links */
+a {
+  display: inline-block;
+  margin-top: 5px;
+  background: #2563eb;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header {
+    padding: 20px;
+  }
+  .photo {
+    width: 90px;
+    height: 90px;
+  }
+}
